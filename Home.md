@@ -14,4 +14,4 @@ Caddy is a Retrieval-Augmented Generation (RAG) platform combining:
 
 ## 🧒 Child pages:
 
-- [](Separate MCP servers per collection SPIKE)
+- [Separate MCP servers per collection SPIKE](https://github.com/i-dot-ai/caddy/wiki/Separate-MCP-servers-per-collection-SPIKE)
