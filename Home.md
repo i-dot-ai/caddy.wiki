@@ -2,7 +2,7 @@
 
 Caddy is a Retrieval-Augmented Generation (RAG) platform combining:
 
-- `model`: A FastAPI-based LLM service backed by Qdrant
+- `model`: A FastAPI-based document management service backed by Qdrant
 - `frontend`: A nextjs admin site for managing document collections and permissions within a web GUI
 
 What does this really mean?
