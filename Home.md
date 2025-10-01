@@ -16,4 +16,4 @@ Caddy is a Retrieval-Augmented Generation (RAG) platform combining:
 
 - [Separate MCP servers per collection SPIKE](https://github.com/i-dot-ai/caddy/wiki/Separate-MCP-servers-per-collection-SPIKE)
 - [Running costs](https://github.com/i-dot-ai/caddy/wiki/running-costs)
-- [Qdrant vs opensearch: FIGHT!](https://github.com/i-dot-ai/caddy/wiki/Qdrant-vs-Opensearch:-FIGHT!)
+- [Qdrant vs Opensearch: FIGHT!](https://github.com/i-dot-ai/caddy/wiki/Qdrant-vs-Opensearch:-FIGHT!)
