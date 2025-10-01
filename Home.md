@@ -12,7 +12,7 @@ Caddy is a Retrieval-Augmented Generation (RAG) platform combining:
 | `model`  | LLM + OpenSearch API and ingestion     |
 | `frontend`| Document and user management   |
 
-## 🧒 Child pages:
+## 🧒 Child pages
 
 - [Separate MCP servers per collection SPIKE](https://github.com/i-dot-ai/caddy/wiki/Separate-MCP-servers-per-collection-SPIKE)
 - [Running costs](https://github.com/i-dot-ai/caddy/wiki/running-costs)
