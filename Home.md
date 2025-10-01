@@ -25,3 +25,4 @@ Caddy exposes both a REST API for the handling of files and collections from the
 - [Separate MCP servers per collection SPIKE](https://github.com/i-dot-ai/caddy/wiki/Separate-MCP-servers-per-collection-SPIKE)
 - [Running costs](https://github.com/i-dot-ai/caddy/wiki/running-costs)
 - [Qdrant vs Opensearch: FIGHT!](https://github.com/i-dot-ai/caddy/wiki/Qdrant-vs-Opensearch:-FIGHT!)
+- Authentication & Authorisation
