@@ -22,3 +22,9 @@ LLM's are notorious for trying, sometimes unsuccessfully, to think they know bet
 For example, we saw that when giving the LLM a presigned S3 url for downloading original documents, the LLM almost always removed the query string from the link, rendering it useless. We also found that sometimes it would change the name of query string keys, also breaking the link. In rare occasions, the LLM would leave the link itself working, but would mangle the markdown rendering of it to the point it became useless.
 
 The workaround for this we decided, would be to have caddy serve the files as a download in its own endpoints. The upside would be the lack of need for direct S3 links, and therefore any query strings, and increased control of document access. The downside, however, would be tying gov-ai and caddy together even further, far increased complexity just for file downloads, and the unknown factor of the LLM still possibly mangling the links.
+
+## Can it be genericised?
+
+Short answer, yes. Long answer, yes but with a bit of work in specific areas.
+
+Most of the genericisation will have to happen in gov-ai. It relies on some specific things available in caddy, specifically around the MCP calls. Caddy itself is quite generic, and just contains some specific business logic around permissions etc. that can be removed or modified as required.
