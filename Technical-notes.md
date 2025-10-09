@@ -28,3 +28,11 @@ The workaround for this we decided, would be to have caddy serve the files as a 
 Short answer, yes. Long answer, yes but with a bit of work in specific areas.
 
 Most of the genericisation will have to happen in gov-ai. It relies on some specific things available in caddy, specifically around the MCP calls. Caddy itself is quite generic, and just contains some specific business logic around permissions etc. that can be removed or modified as required.
+
+## Scaling considerations
+
+For scaling, the caddy side should handle scaling horizontally pretty nicely. Currently, we haven't found any issue with load on any part of the system. The part that will likely produce issues would be:
+
+- large simultaneous file uploads (should probably use stream if possible) would probably affect the memory on the container
+- large number of documents in the vector database would slightly slow down search _eventually_
+- gov-ai will only support a single container instance at the moment, due to local storage of session data (sticky sessions might fix this)
