@@ -37,7 +37,7 @@ For scaling, the caddy side should handle scaling horizontally pretty nicely. Cu
 - large number of documents in the vector database would slightly slow down search _eventually_
 - gov-ai will only support a single container instance at the moment, due to local storage of session data (sticky sessions might fix this)
 
-## File ingestion issues
+## File ingestion issues
 
 We've found a couple of pain-points so far when ingesting documents into the system. Specifically in the chunking, embedding and converting steps of the ingestion. The main problems are the following:
 
