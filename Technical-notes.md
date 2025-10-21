@@ -36,3 +36,14 @@ For scaling, the caddy side should handle scaling horizontally pretty nicely. Cu
 - large simultaneous file uploads (should probably use stream if possible) would probably affect the memory on the container
 - large number of documents in the vector database would slightly slow down search _eventually_
 - gov-ai will only support a single container instance at the moment, due to local storage of session data (sticky sessions might fix this)
+
+## File ingestion issues
+
+We've found a couple of pain-points so far when ingesting documents into the system. Specifically in the chunking, embedding and converting steps of the ingestion. The main problems are the following:
+
+- Verifying the file is of the expected format, for security reasons
+- Links within .md files being loaded when browsing document chunks in caddy-admin
+- Special symbols in files can cause markitdown to skip entire sections of content
+- No retry or reporting of issues within the files during upload
+
+To rectify most of these, building a proper document parsing, processing and embedding pipeline would be the most effective solution
