@@ -17,7 +17,7 @@ Caddy exposes both a REST API for the handling of files and collections from the
 
 | Folder   | Description                            |
 |----------|----------------------------------------|
-| `model`  | LLM + Qdrant API and ingestion     |
+| `model`  | Qdrant integration and document ingestion     |
 | `frontend`| Document and user management   |
 
 ## 🧒 Child pages
