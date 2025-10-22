@@ -4,7 +4,7 @@
 
 *Authorisation* is the act of allowing or denying access to certain resources or parts of a system, _after_ you've authenticated. For example, do you have access to view a certain google drive file, after logging in to your gmail account.
 
-## How is this handled in caddy
+## How is this handled in caddy
 
 Caddy currently has 2 ways to authorise with the system, and a single way to authenticate with i.ai infrastructure.
 
