@@ -27,3 +27,4 @@ Caddy exposes both a REST API for the handling of files and collections from the
 - [Qdrant vs Opensearch: FIGHT!](https://github.com/i-dot-ai/caddy/wiki/Qdrant-vs-Opensearch:-FIGHT!)
 - [Authentication & Authorisation](https://github.com/i-dot-ai/caddy/wiki/Authentication-&-Authorisation)
 - [Technical notes](https://github.com/i-dot-ai/caddy/wiki/Technical-notes)
+- [Design and User Research notes](https://github.com/i-dot-ai/caddy/wiki/Design-and-User-Research-Notes)
