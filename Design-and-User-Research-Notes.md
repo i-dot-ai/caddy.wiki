@@ -10,8 +10,6 @@ Caddy consists of:
 1. A chat interface where you can interact with Caddy collections via a RAG-enabled LLM
 2. An admin interface where you can create Caddy collections and manage who has access to them
 
-
-
 <img width="50%" alt="Screenshot of the Caddy chat interface" src="https://github.com/user-attachments/assets/c7d4df3b-c656-429a-8dc0-fdeb429d3c36" />
 
 _Screenshot of the Caddy chat interface_
@@ -20,6 +18,9 @@ _Screenshot of the Caddy chat interface_
 
 _Screenshot of the Caddy admin interface_
 
+Caddy is built using the Model Context Protocol, meaning that:
+- Other MCP servers can be added to the chat interface
+- Caddy itself is an MCP server, so can be integrated into other AI assistants
 
 ## Who is Caddy for?
 
