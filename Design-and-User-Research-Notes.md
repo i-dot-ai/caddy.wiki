@@ -1,6 +1,25 @@
 This page summarises the design and user research findings from our time spent developing Caddy. It describes the main use cases we found for the product, the key insights from user research and ends with a list of ten additional product features that a team might consider if they were picking up this product for further development.
 
 ---
+## What is Caddy?
+
+Caddy is a tool for creating simple AI assistants that can access information stored in collections of documents and web pages.
+
+Caddy consists of:
+
+1. A chat interface where you can interact with Caddy collections via a RAG-enabled LLM
+2. An admin interface where you can create Caddy collections and manage who has access to them
+
+
+
+<img width="50%" alt="Screenshot of the Caddy chat interface" src="https://github.com/user-attachments/assets/c7d4df3b-c656-429a-8dc0-fdeb429d3c36" />
+
+_Screenshot of the Caddy chat interface_
+
+<img width="50%" alt="Screenshot of the Caddy admin interface" src="https://github.com/user-attachments/assets/2d1d7b6e-5e45-455b-a878-14a77d39d8cb" />
+
+_Screenshot of the Caddy admin interface_
+
 
 ## Who is Caddy for?
 
