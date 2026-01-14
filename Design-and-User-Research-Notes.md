@@ -1,4 +1,4 @@
-This page summarises the design and user research findings from our time spent developing Caddy. It describes the main use cases we found for the product, the key insights from user research and ends with a list of ten additional product features that a team might consider if they were picking up this product for further development.
+This page summarises the design and user research findings from our time spent developing Caddy. It describes the main use cases we found for the product, the key insights from user research and ends with a list of ten additional product features that a team might consider if they were picking up this product for further development, plus some general reflections.
 
 ---
 ## What is Caddy?
