@@ -83,5 +83,22 @@ During product incubation we often discussed other potentially valuable features
     2. Adding other editors to a collection   
     3. Implementing document versioning. Currently documents are deleted when updated documents are added. This could cause issues where outdated remain in the system and are called upon.
 
- 
+## Further reflections
+
+### 1. Is RAG the new dashboard?
+
+Sometimes, when people say that they need a dashboard, it's more an expression of a feeling that they are not in control. A dashboard might help alleviate this to some extent, but the real work lies in addressing the underlying processes, complexity and disorganisation that has produced that feeling.
+
+It might be the case that the desire for a RAG assistant that sits on top of a large corpus of information is scratching a similar itch. In which case, perhaps there's another strategy, which is to use RAG AI technologies to help content owners and editors improve the quality of the underlying information, so that it can be more easily used without AI mediation.
+
+### 2. Trust and Control
+
+It's reasonable to ask whether we might have more impact by focussing on providing safe public sector access to existing, commodity tools like Gemini, Claude, ChatGPT and Copilot.
+
+Two reasons why a bespoke solution might be advantageous relate to issues of trust and control:
+
+** Trust: ** Sometimes it's very important that the people using a service trust it, and sometimes that can best be achieved by presenting the service as an official government source of information. A bespoke service can do this.
+
+** Control: ** Sometimes it's important that your users all follow the same process and use the same underlying information. A bespoke tool can usefully restrict workflows, prompts and supporting content in a way that might be desirable to business owners or professional bodies.
+
 
